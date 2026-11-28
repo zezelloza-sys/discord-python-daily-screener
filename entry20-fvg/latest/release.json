@@ -1,22 +1,22 @@
 {
   "version": "FVG_EMA21_DAILY_V2_LAYER_LABELS",
-  "package_id": "b9d95e222e7ff5ce9ea8713a60645d27bb944b10890211bfc4316675803737a6",
-  "price_cutoff": "2026-11-25",
+  "package_id": "04718c110c77d7037af4a8054d07c434f0ae2b434af8b7895ad30f0d0912128e",
+  "price_cutoff": "2026-11-27",
   "rule_id": "FIRST_FVG_DEFENSE_EMA21_V1",
   "research_only": true,
   "first_publication_does_not_backdate_signals": true,
   "files": {
-    "index.html": "2f2d1a0e3f9001c3a559cc6563ccb93f9235423f085a77f06e0193ea395ea3be",
-    "KBAR.html": "9ae6b348b2132e7894978aabd6121145f858021e6a17e2878e5cd92c30abd193",
-    "DATA.js": "70e54148327158042eb9fbe6d833cd3d47ccc3c553fdf00533a81faa960787f4",
+    "index.html": "1074b3f13ed46631e84ee735147f9a08a8228203433a43ac6fae831b56275164",
+    "KBAR.html": "a93f829ab40fb16322d4cbe1df71e52ea888ef800848cfc8cca5efd7a7f58340",
+    "DATA.js": "10134a9b3bcf638980952b2431988a8ab88b30314a0ffb6386c4604eb26009ea",
     "VIEW.js": "9d12a3a2924b08cf14b509896aad1cf7e1be0a034422e0468b2c28ac5fb75e4b",
     "STYLE.css": "8190ba198d1c588393b57c533a892485ae794613a13025a8f6deadb607e46d9d",
-    "summary.png": "5cc059d19aa0c656e18411f71d2fb11090940cba75e9096509c5a8645a0274db",
-    "curated-kbar.png": "79286a2077ca780959c112c24de0edd755b1e28e24b163c6c133fc965c1978ce",
-    "market-kbar.png": "5efdc56bc3bad8fdcac6655c60744ce8f203acda448ec851e60cf8df0927870e",
-    "watchlist_curated.txt": "4409283b10fb433602c4cb3ecbcff83fdabe61ce58421fd39c876782c44f3f8e",
-    "watchlist_market.txt": "6fa3ec222a0ddb87edd2873a12ef0e94f492d922809725a1250e47d6b816c2a5",
+    "summary.png": "7d93abe650a98dcb1d611863d71188de5e49affcf8ecd429f4e45a71295493fc",
+    "curated-kbar.png": "4e69ffb05d658a279488affe2440c5f090db6f9506f8ba593a6a9c48005a2104",
+    "market-kbar.png": "72e30cc80889cc10dbba5bde4df679f95da15ea884a22c0dca8b11f13716476f",
+    "watchlist_curated.txt": "8f020090a0f991aaf9b6b3dd5f27d4ee8421c3fcb594fcdf8e9c2b5cd5ed2e60",
+    "watchlist_market.txt": "f5432a0d00a455c35406c86e636ef8c67ce996997e40823a957f1f2f27c3f688",
     "signals_curated.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-    "signals_market.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    "signals_market.txt": "a5487ba66cc35548e3b59af4190f76f379adca0f838a48401f5c5494b05b0a01"
   }
 }
