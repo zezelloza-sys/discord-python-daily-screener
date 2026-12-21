@@ -1,0 +1,22 @@
+{
+  "version": "FVG_EMA21_DAILY_V2_LAYER_LABELS",
+  "package_id": "9b594915d7925dc795500e67b12e669c3b1e71768de63652c961c0d4ca23adb9",
+  "price_cutoff": "2026-12-18",
+  "rule_id": "FIRST_FVG_DEFENSE_EMA21_V1",
+  "research_only": true,
+  "first_publication_does_not_backdate_signals": true,
+  "files": {
+    "index.html": "cfa44036373c772812480ecbc8c9f50c81ece49b87e97d9946da7511bd1074cf",
+    "KBAR.html": "e2fb34bbb01bad8229715ff033d92106d8449bd64429ec67384b79b1bf3cf543",
+    "DATA.js": "ff26a999ec49ce7fa04d0f0819f6b86f7f656fefdda015251c554cac7d8125b4",
+    "VIEW.js": "9d12a3a2924b08cf14b509896aad1cf7e1be0a034422e0468b2c28ac5fb75e4b",
+    "STYLE.css": "8190ba198d1c588393b57c533a892485ae794613a13025a8f6deadb607e46d9d",
+    "summary.png": "ab5f7ac6d725ecd699870351ddc156e2f63aa869f97618211b76f17708229889",
+    "curated-kbar.png": "7581f3d773f6e56a05d4b497b3b004d2a95dc599d7e819453b6d552e44908ce4",
+    "market-kbar.png": "73e11695693ba39a2c6231b27563df7b4c7f72d701a0b325607a8addc36994d2",
+    "watchlist_curated.txt": "e46be658308d9a8a9351d9d664aaf098885cf7fef5a8e68aff0bc1ea6fdaa10d",
+    "watchlist_market.txt": "d5e5b4cb65f81a3265b694a2883d9ba4e4381d3108692749950fc8a32e4575c2",
+    "signals_curated.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "signals_market.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  }
+}
