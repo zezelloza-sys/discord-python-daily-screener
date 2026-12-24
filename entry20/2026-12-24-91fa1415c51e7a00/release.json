@@ -1,0 +1,17 @@
+{
+  "version": "ENTRY20_DAILY_DELIVERY_V2_OVERVIEW_CHARTS",
+  "package_id": "91fa1415c51e7a004eb1fec598a44bb42b33cbfe9cd299cb50eb4076fd71e809",
+  "price_cutoff": "2026-12-24",
+  "source_recorded_at": "2026-12-24T23:43:13.086026+00:00",
+  "research_only": true,
+  "historical_not_prospective": true,
+  "files": {
+    "index.html": "6f077ec4bc1f9dbe17f178de2db14f9ebaccdc59c460868d60d7e813a3bfd2fc",
+    "KBAR.html": "540e352c02d026d9cf5ad5d9c6aa56c2171f20ff7b142af609ad263d1637c8d0",
+    "watchlist_curated.txt": "8421dde05bdd805dc416ba05a6c5135e114daae71f089c78e7f81eafb86bc615",
+    "watchlist_market.txt": "90fb06ba7a91d8aa95b168969f6bb1cbbc0215681672ee63e677a5044b8aca5d",
+    "summary.png": "f101dfade20582f22fb6af3685bdf0752abd3f77880a76bc92c541cfba4b864f",
+    "curated-kbar.png": "ec3838755a5ea657aa3af58b58b9ae943a39a0eb85c1fd1c7833b2c22a18cb35",
+    "market-kbar.png": "cb6262318156363bdf2c3a1ad2d07db59bba1b02fd10f7de383a8196467d9a60"
+  }
+}
